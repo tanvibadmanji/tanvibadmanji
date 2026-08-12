@@ -1,7 +1,7 @@
 
 # Hi there 👋 I'm Tanvi Badmanji
 
-### 📊 Financial Analyst | MBA Finance | Business Intelligence & Data Analytics
+### 📊 Financial Analyst | MBA Finance | Power BI | Data Analytics | Business Intelligence
 
 I’m a **Financial Analyst** with an **MBA in Finance**, passionate about transforming business data into meaningful insights and helping businesses make data-driven decisions.
 
